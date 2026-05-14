@@ -1,0 +1,92 @@
+/* ==========================================================================
+   Theme overlay — light / dark + sidebar variants
+   Sits ON TOP of tokens-base.css. Toggles via [data-theme] on <html>.
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  /* App surfaces */
+  --app-bg:            var(--lp-ink-50);
+  --app-surface:       var(--lp-white);
+  --app-surface-alt:   var(--lp-ink-50);
+  --app-surface-hi:    var(--lp-ink-100);
+  --app-border:        var(--lp-ink-200);
+  --app-border-strong: var(--lp-ink-300);
+  --app-divider:       var(--lp-ink-100);
+
+  --app-fg:            var(--lp-ink-900);
+  --app-fg-2:          var(--lp-ink-700);
+  --app-fg-3:          var(--lp-ink-500);
+  --app-fg-muted:      var(--lp-ink-400);
+
+  --app-input-bg:      var(--lp-white);
+  --app-input-border:  var(--lp-ink-200);
+
+  --app-hover:         var(--lp-ink-50);
+  --app-row-hover:     var(--lp-ink-50);
+  --app-row-selected:  var(--lp-indigo-50);
+
+  --app-overlay:       rgba(14, 16, 32, 0.42);
+
+  /* Sidebar — dark by default */
+  --side-bg:           #0F1024;
+  --side-surface-hi:   rgba(255,255,255,0.06);
+  --side-border:       rgba(255,255,255,0.08);
+  --side-text:         #E8E9F4;
+  --side-text-muted:   #8C8FB8;
+  --side-active-bg:    var(--lp-indigo-500);
+  --side-active-text:  #FFFFFF;
+
+  /* Skeletons */
+  --skeleton-1: var(--lp-ink-100);
+  --skeleton-2: var(--lp-ink-200);
+}
+
+[data-theme="dark"] {
+  --app-bg:            #0B0D1A;
+  --app-surface:       #141729;
+  --app-surface-alt:   #11132A;
+  --app-surface-hi:    #1C1F34;
+  --app-border:        #262A44;
+  --app-border-strong: #353A5E;
+  --app-divider:       #1F2238;
+
+  --app-fg:            #EEF0FB;
+  --app-fg-2:          #C9CCE2;
+  --app-fg-3:          #8A8FA9;
+  --app-fg-muted:      #5E6280;
+
+  --app-input-bg:      #1A1D32;
+  --app-input-border:  #2A2E4A;
+
+  --app-hover:         #1B1E36;
+  --app-row-hover:     #1A1D34;
+  --app-row-selected:  rgba(91, 95, 239, 0.16);
+
+  --app-overlay:       rgba(0, 0, 0, 0.55);
+
+  --side-bg:           #07091A;
+  --side-surface-hi:   rgba(255,255,255,0.05);
+  --side-border:       rgba(255,255,255,0.06);
+  --side-text:         #E8E9F4;
+  --side-text-muted:   #7A7E9C;
+
+  --skeleton-1: #1B1E36;
+  --skeleton-2: #232745;
+}
+
+/* Sidebar = light variant (works in both color modes) */
+[data-sidebar="light"] {
+  --side-bg:          var(--app-surface);
+  --side-surface-hi:  var(--app-hover);
+  --side-border:      var(--app-border);
+  --side-text:        var(--app-fg);
+  --side-text-muted:  var(--app-fg-3);
+  --side-active-bg:   var(--lp-indigo-50);
+  --side-active-text: var(--lp-indigo-600);
+}
+
+[data-theme="dark"][data-sidebar="light"] {
+  --side-active-bg:   rgba(91, 95, 239, 0.18);
+  --side-active-text: #B8C0FF;
+}

@@ -1,0 +1,125 @@
+/* ==========================================================================
+   LeadPlus design tokens — colors, type, spacing, shadows, motion
+   Imported once globally. AntD theme reads these via JS (antd-theme.ts).
+   ========================================================================== */
+
+:root {
+  /* --- Brand palette --- */
+  --lp-indigo-50:  #EEF0FF;
+  --lp-indigo-100: #DCE0FF;
+  --lp-indigo-200: #B8C0FF;
+  --lp-indigo-300: #8C97FB;
+  --lp-indigo-400: #6B74F5;
+  --lp-indigo-500: #5B5FEF;
+  --lp-indigo-600: #4A4DD4;
+  --lp-indigo-700: #3A3DAE;
+  --lp-indigo-800: #2B2D82;
+  --lp-indigo-900: #1C1E56;
+
+  /* --- Accents --- */
+  --lp-analyst:  #7C6FE8;
+  --lp-diplomat: #2FB18F;
+  --lp-sentinel: #3D8BD8;
+  --lp-explorer: #E5A23A;
+
+  /* --- Neutrals --- */
+  --lp-ink-900: #0E1020;
+  --lp-ink-800: #1C1F33;
+  --lp-ink-700: #2F334A;
+  --lp-ink-600: #4A4E67;
+  --lp-ink-500: #6C7088;
+  --lp-ink-400: #9196AE;
+  --lp-ink-300: #C2C6D8;
+  --lp-ink-200: #E0E3EE;
+  --lp-ink-100: #EFF1F7;
+  --lp-ink-50:  #F7F8FC;
+  --lp-white:   #FFFFFF;
+
+  /* --- Feedback --- */
+  --lp-success: #1F9D6B;
+  --lp-warning: #D98A1C;
+  --lp-danger:  #D84040;
+  --lp-info:    #3D8BD8;
+
+  /* --- Typography families (Inter only) --- */
+  --font-sans: 'Inter Variable', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+
+  /* --- Radii --- */
+  --r-xs: 4px;
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-lg: 12px;
+  --r-xl: 14px;
+  --r-2xl: 20px;
+  --r-full: 999px;
+
+  /* --- Shadows --- */
+  --shadow-xs: 0 1px 2px rgba(14, 16, 32, 0.04);
+  --shadow-sm: 0 2px 6px rgba(14, 16, 32, 0.06);
+  --shadow-md: 0 6px 18px rgba(14, 16, 32, 0.08);
+  --shadow-lg: 0 14px 36px rgba(14, 16, 32, 0.10);
+  --shadow-brand: 0 10px 30px rgba(91, 95, 239, 0.22);
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+}
+
+/* --- Light theme (default) --- */
+:root,
+[data-theme='light'] {
+  --app-bg:            var(--lp-ink-50);
+  --app-surface:       var(--lp-white);
+  --app-surface-alt:   var(--lp-ink-50);
+  --app-surface-hi:    var(--lp-ink-100);
+  --app-border:        var(--lp-ink-200);
+  --app-border-strong: var(--lp-ink-300);
+  --app-divider:       var(--lp-ink-100);
+
+  --app-fg:        var(--lp-ink-900);
+  --app-fg-2:      var(--lp-ink-700);
+  --app-fg-3:      var(--lp-ink-500);
+  --app-fg-muted:  var(--lp-ink-400);
+
+  --app-input-bg:     var(--lp-white);
+  --app-input-border: var(--lp-ink-200);
+  --app-hover:        var(--lp-ink-50);
+
+  /* Sidebar — dark by default */
+  --side-bg:          #0F1024;
+  --side-surface-hi:  rgba(255, 255, 255, 0.06);
+  --side-border:      rgba(255, 255, 255, 0.08);
+  --side-text:        #E8E9F4;
+  --side-text-muted:  #8C8FB8;
+  --side-active-bg:   var(--lp-indigo-500);
+  --side-active-text: #FFFFFF;
+}
+
+/* --- Dark theme --- */
+[data-theme='dark'] {
+  --app-bg:            #0B0D1A;
+  --app-surface:       #141729;
+  --app-surface-alt:   #11132A;
+  --app-surface-hi:    #1C1F34;
+  --app-border:        #262A44;
+  --app-border-strong: #353A5E;
+  --app-divider:       #1F2238;
+
+  --app-fg:        #EEF0FB;
+  --app-fg-2:      #C9CCE2;
+  --app-fg-3:      #8A8FA9;
+  --app-fg-muted:  #5E6280;
+
+  --app-input-bg:     #1A1D32;
+  --app-input-border: #2A2E4A;
+  --app-hover:        #1B1E36;
+
+  --side-bg:          #07091A;
+  --side-surface-hi:  rgba(255, 255, 255, 0.05);
+  --side-border:      rgba(255, 255, 255, 0.06);
+  --side-text:        #E8E9F4;
+  --side-text-muted:  #7A7E9C;
+}

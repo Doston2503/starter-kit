@@ -1,0 +1,162 @@
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--app-bg);
+  color: var(--app-fg);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition:
+    background-color var(--dur-base) var(--ease-out),
+    color var(--dur-base) var(--ease-out);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--app-border-strong);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--app-fg-muted);
+}
+
+.full-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* ---------- Sidebar ---------- */
+.sb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px;
+  font-weight: 700;
+  font-size: 16px;
+  letter-spacing: -0.01em;
+  color: var(--side-text);
+}
+.sb-brand .mark {
+  width: 26px;
+  height: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 2px;
+  flex-shrink: 0;
+}
+.sb-brand .mark > div {
+  border-radius: 3px;
+}
+.sb-brand .mark > div:nth-child(1) { background: var(--lp-indigo-500); }
+.sb-brand .mark > div:nth-child(2) { background: var(--lp-diplomat); }
+.sb-brand .mark > div:nth-child(3) { background: var(--lp-sentinel); }
+.sb-brand .mark > div:nth-child(4) { background: var(--lp-explorer); }
+
+.sb-group-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--side-text-muted);
+  padding: 14px 16px 6px;
+  font-weight: 600;
+}
+
+.sb-badge {
+  margin-left: auto;
+  font-size: 10.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: inherit;
+  line-height: 1.4;
+}
+
+/* ---------- KPI card (Dashboard) ---------- */
+.kpi {
+  position: relative;
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow: hidden;
+}
+.kpi .lbl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--lp-indigo-500);
+}
+.kpi .lbl .ic {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: var(--lp-indigo-50);
+  color: var(--lp-indigo-500);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+[data-theme='dark'] .kpi .lbl .ic {
+  background: rgba(91, 95, 239, 0.16);
+}
+.kpi .val {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--app-fg);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-top: 2px;
+}
+.kpi .delta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.kpi .delta.up { color: var(--lp-success); }
+.kpi .delta.down { color: var(--lp-danger); }
+.kpi .delta .vs {
+  color: var(--app-fg-3);
+  font-weight: 500;
+}
+.kpi .spark {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  color: var(--lp-indigo-500);
+  pointer-events: none;
+}

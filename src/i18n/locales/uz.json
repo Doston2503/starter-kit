@@ -1,0 +1,89 @@
+{
+  "common": {
+    "search": "Qidirish...",
+    "filter": "Filtr",
+    "reset": "Tozalash",
+    "create": "Yaratish",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "confirm": "Tasdiqlash",
+    "loading": "Yuklanmoqda...",
+    "noData": "Ma'lumot topilmadi",
+    "actions": "Amallar",
+    "yes": "Ha",
+    "no": "Yo'q",
+    "back": "Orqaga",
+    "language": "Til",
+    "theme": "Mavzu",
+    "logout": "Chiqish",
+    "welcome": "Xush kelibsiz",
+    "success": "Muvaffaqiyatli",
+    "error": "Xatolik",
+    "soon": "Tez orada",
+    "today": "Bugun",
+    "notifications": "Bildirishnomalar"
+  },
+  "menu": {
+    "groupMain": "Asosiy",
+    "groupManagement": "Boshqaruv",
+    "dashboard": "Boshqaruv paneli",
+    "analytics": "Analitika",
+    "users": "Foydalanuvchilar",
+    "products": "Mahsulotlar",
+    "orders": "Buyurtmalar"
+  },
+  "dashboard": {
+    "subtitle": "Tizimning umumiy ko'rsatkichlari va so'nggi faoliyat",
+    "totalUsers": "Jami foydalanuvchilar",
+    "activeNow": "Hozir faol",
+    "revenue": "Daromad (oy)",
+    "conversion": "Konversiya",
+    "vsLastMonth": "o'tgan oy",
+    "in24h": "24 soatda",
+    "thisWeek": "shu hafta",
+    "activity": "So'nggi faoliyat",
+    "activitySub": "Tizimda yuz bergan oxirgi voqealar",
+    "quickActions": "Tezkor amallar",
+    "export": "Eksport"
+  },
+  "auth": {
+    "login": "Kirish",
+    "loginTitle": "Tizimga kirish",
+    "email": "Email",
+    "password": "Parol",
+    "loginSuccess": "Muvaffaqiyatli kirdingiz",
+    "loginError": "Email yoki parol noto'g'ri",
+    "demoHint": "Demo: admin@demo.uz / admin123"
+  },
+  "users": {
+    "title": "Foydalanuvchilar",
+    "subtitle": "Foydalanuvchilarni boshqarish",
+    "create": "Yangi foydalanuvchi",
+    "edit": "Foydalanuvchini tahrirlash",
+    "delete": "Foydalanuvchini o'chirish",
+    "deleteConfirm": "Ushbu foydalanuvchini o'chirishni tasdiqlaysizmi?",
+    "name": "Ism",
+    "username": "Login",
+    "email": "Email",
+    "phone": "Telefon",
+    "website": "Web-sayt",
+    "company": "Kompaniya",
+    "city": "Shahar",
+    "created": "Foydalanuvchi yaratildi",
+    "updated": "Foydalanuvchi yangilandi",
+    "deleted": "Foydalanuvchi o'chirildi"
+  },
+  "validation": {
+    "required": "Bu maydon to'ldirilishi shart",
+    "email": "Email noto'g'ri formatda",
+    "minLength": "Kamida {{count}} ta belgi kerak",
+    "maxLength": "Maksimal {{count}} ta belgi"
+  },
+  "errors": {
+    "notFound": "Sahifa topilmadi",
+    "notFoundDesc": "Siz qidirayotgan sahifa mavjud emas",
+    "goHome": "Bosh sahifaga"
+  }
+}

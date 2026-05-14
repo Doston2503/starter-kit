@@ -1,0 +1,89 @@
+{
+  "common": {
+    "search": "Поиск...",
+    "filter": "Фильтр",
+    "reset": "Сбросить",
+    "create": "Создать",
+    "edit": "Редактировать",
+    "delete": "Удалить",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "loading": "Загрузка...",
+    "noData": "Нет данных",
+    "actions": "Действия",
+    "yes": "Да",
+    "no": "Нет",
+    "back": "Назад",
+    "language": "Язык",
+    "theme": "Тема",
+    "logout": "Выйти",
+    "welcome": "Добро пожаловать",
+    "success": "Успешно",
+    "error": "Ошибка",
+    "soon": "Скоро",
+    "today": "Сегодня",
+    "notifications": "Уведомления"
+  },
+  "menu": {
+    "groupMain": "Основное",
+    "groupManagement": "Управление",
+    "dashboard": "Панель управления",
+    "analytics": "Аналитика",
+    "users": "Пользователи",
+    "products": "Товары",
+    "orders": "Заказы"
+  },
+  "dashboard": {
+    "subtitle": "Общие показатели системы и последняя активность",
+    "totalUsers": "Всего пользователей",
+    "activeNow": "Сейчас активны",
+    "revenue": "Доход (мес)",
+    "conversion": "Конверсия",
+    "vsLastMonth": "vs прошлый месяц",
+    "in24h": "за 24ч",
+    "thisWeek": "эта неделя",
+    "activity": "Последняя активность",
+    "activitySub": "Последние события в системе",
+    "quickActions": "Быстрые действия",
+    "export": "Экспорт"
+  },
+  "auth": {
+    "login": "Войти",
+    "loginTitle": "Вход в систему",
+    "email": "Email",
+    "password": "Пароль",
+    "loginSuccess": "Вы успешно вошли",
+    "loginError": "Неверный email или пароль",
+    "demoHint": "Демо: admin@demo.uz / admin123"
+  },
+  "users": {
+    "title": "Пользователи",
+    "subtitle": "Управление пользователями",
+    "create": "Новый пользователь",
+    "edit": "Редактировать пользователя",
+    "delete": "Удалить пользователя",
+    "deleteConfirm": "Подтвердить удаление пользователя?",
+    "name": "Имя",
+    "username": "Логин",
+    "email": "Email",
+    "phone": "Телефон",
+    "website": "Сайт",
+    "company": "Компания",
+    "city": "Город",
+    "created": "Пользователь создан",
+    "updated": "Пользователь обновлён",
+    "deleted": "Пользователь удалён"
+  },
+  "validation": {
+    "required": "Обязательное поле",
+    "email": "Неверный формат email",
+    "minLength": "Минимум {{count}} символов",
+    "maxLength": "Максимум {{count}} символов"
+  },
+  "errors": {
+    "notFound": "Страница не найдена",
+    "notFoundDesc": "Запрашиваемая страница не существует",
+    "goHome": "На главную"
+  }
+}

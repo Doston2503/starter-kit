@@ -1,0 +1,89 @@
+{
+  "common": {
+    "search": "Search...",
+    "filter": "Filter",
+    "reset": "Reset",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "noData": "No data",
+    "actions": "Actions",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back",
+    "language": "Language",
+    "theme": "Theme",
+    "logout": "Logout",
+    "welcome": "Welcome",
+    "success": "Success",
+    "error": "Error",
+    "soon": "Soon",
+    "today": "Today",
+    "notifications": "Notifications"
+  },
+  "menu": {
+    "groupMain": "Main",
+    "groupManagement": "Management",
+    "dashboard": "Dashboard",
+    "analytics": "Analytics",
+    "users": "Users",
+    "products": "Products",
+    "orders": "Orders"
+  },
+  "dashboard": {
+    "subtitle": "System overview and recent activity",
+    "totalUsers": "Total users",
+    "activeNow": "Active now",
+    "revenue": "Revenue (mo)",
+    "conversion": "Conversion",
+    "vsLastMonth": "vs last month",
+    "in24h": "in 24h",
+    "thisWeek": "this week",
+    "activity": "Recent activity",
+    "activitySub": "Latest events in the system",
+    "quickActions": "Quick actions",
+    "export": "Export"
+  },
+  "auth": {
+    "login": "Login",
+    "loginTitle": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "loginSuccess": "Logged in successfully",
+    "loginError": "Invalid email or password",
+    "demoHint": "Demo: admin@demo.uz / admin123"
+  },
+  "users": {
+    "title": "Users",
+    "subtitle": "Manage users",
+    "create": "New user",
+    "edit": "Edit user",
+    "delete": "Delete user",
+    "deleteConfirm": "Are you sure you want to delete this user?",
+    "name": "Name",
+    "username": "Username",
+    "email": "Email",
+    "phone": "Phone",
+    "website": "Website",
+    "company": "Company",
+    "city": "City",
+    "created": "User created",
+    "updated": "User updated",
+    "deleted": "User deleted"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Invalid email format",
+    "minLength": "At least {{count}} characters",
+    "maxLength": "Maximum {{count}} characters"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "notFoundDesc": "The page you are looking for does not exist",
+    "goHome": "Go home"
+  }
+}
